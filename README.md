@@ -1,6 +1,6 @@
 ### 👋 Hi there 
 
-I'm Vinicius Gouveia, I am an Android Developer with 5 years of experience, passionate about building high-quality mobile applications. Throughout my career, I have contributed to a lot of projects in the financial, real estate, dairy, and cosmetics sectors, developing and optimizing scalable solutions that enhance user experience and business efficiency. My journey in mobile development has given me the opportunity to work with diverse teams, solve complex challenges, and continuously evolve my technical and analytical skills. I am driven by best development practices and a strong commitment to delivering impactful solutions that go beyond functionality.
+I'm Vinicius Gouveia, I am an Android Developer with 6 years of experience, passionate about building high-quality mobile applications. Throughout my career, I have contributed to a lot of projects in the financial, real estate, dairy, and cosmetics sectors, developing and optimizing scalable solutions that enhance user experience and business efficiency. My journey in mobile development has given me the opportunity to work with diverse teams, solve complex challenges, and continuously evolve my technical and analytical skills. I am driven by best development practices and a strong commitment to delivering impactful solutions that go beyond functionality.
 
 ### 🚀 Expertise
 
