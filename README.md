@@ -1,19 +1,27 @@
-### 👋 Hi there 
+### 👋 Hi there
 
-I'm Vinicius Gouveia, I am an Android Developer with 6 years of experience, passionate about building high-quality mobile applications. Throughout my career, I have contributed to a lot of projects in the financial, real estate, dairy, and cosmetics sectors, developing and optimizing scalable solutions that enhance user experience and business efficiency. My journey in mobile development has given me the opportunity to work with diverse teams, solve complex challenges, and continuously evolve my technical and analytical skills. I am driven by best development practices and a strong commitment to delivering impactful solutions that go beyond functionality.
+I'm Vinicius Gouveia, a Senior Android Engineer with 6+ years of experience building, scaling, and maintaining high-performance native mobile applications in Kotlin and Java. Most recently, I co-authored and launched a flagship US product app from the ground up, scaling it to 100k+ downloads with a 4.6★ rating and 99.92% crash-free sessions.
+
+Throughout my career, I've contributed to high-impact applications across the education, financial, real estate, and cosmetics sectors, focusing on clean code, reliability, and measurable user value.
 
 ### 🚀 Expertise
 
-My expertise lies in Android development with Kotlin and Java, applying modularization and architectural patterns such as MVVM, MVI, and MVP to ensure maintainability and scalability. I have deep knowledge of Android security, including code obfuscation, encryption, and Runtime Application Self-Protection (RASP), as well as experience in optimizing legacy applications while maintaining high unit test coverage (95%+). I actively work with Jetpack Compose, Room, Navigation, Retrofit, and Firebase, leveraging these technologies to enhance application performance and reliability. Additionally, I am a strong advocate for Clean Architecture, SOLID principles, and design patterns, always striving to write clean, efficient, and maintainable code. My next goal for the future is to become a more well-rounded mobile developer. That’s why, in addition to my Android-focused studies, I will improve my skills in cross-platform applications.
- 
+* **Architecture & Modern Android:** Deep experience with Kotlin, Java, Jetpack Compose, Kotlin Coroutines/Flow, and modularized architectures (MVI, MVVM, Clean Architecture, SOLID principles).
+* **Mobile Security & Reliability:** Proven track record implementing code obfuscation, class encryption, and RASP (Runtime Application Self-Protection) for 10M+ download financial apps, alongside production on-call monitoring and automated testing (95%+ unit test coverage).
+* **Product-Driven Engineering:** Experienced working closely with Product Managers and Designers to ship intuitive, data-driven features while leveraging AI coding workflows (Claude Code, GitHub Copilot, Gemini) to accelerate delivery.
+
 ### 💻 Tech Stack
 
- ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ### 🌐 Socials
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-gouveia-dev) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/vini.gouveia)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-gouveia-dev)
 
-### 📊 GitHub Stats
+### 📊 Most Used Languages
 
-![ViniGouveia's GitHub stats](https://github-readme-stats.vercel.app/api?username=ViniGouveia&show_icons=true&bg_color=00000000) ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ViniGouveia&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ViniGouveia&layout=compact&theme=tokyonight)
